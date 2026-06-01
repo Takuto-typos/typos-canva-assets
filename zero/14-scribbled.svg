@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="800" height="1000">
+<defs><style>@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@200;300;400;500;700;800;900&family=Major+Mono+Display&family=Noto+Serif+JP:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Special+Elite&family=VT323&display=swap");</style></defs>
+<ellipse cx="200" cy="250" rx="118" ry="168" fill="none" stroke="#92E5BD" stroke-width="6"/>
+<ellipse cx="203" cy="248" rx="122" ry="172" fill="none" stroke="#92E5BD" stroke-width="3" transform="rotate(2 203 248)"/>
+<ellipse cx="197" cy="252" rx="115" ry="165" fill="none" stroke="#92E5BD" stroke-width="3" transform="rotate(-3 197 252)"/>
+<circle cx="200" cy="250" r="9" fill="#92E5BD"/>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="800" height="1000">
+<defs><style>@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@200;300;400;500;700;800;900&family=Major+Mono+Display&family=Noto+Serif+JP:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Special+Elite&family=VT323&display=swap");</style></defs>
+<defs><path id="m18" d="M85,250 C85,160 130,80 200,80 C270,80 315,160 315,250 C315,360 270,420 200,420 C130,420 85,360 85,250 Z"/></defs>
+<text font-family="IBM Plex Mono, monospace" font-size="34" font-weight="700" fill="#92E5BD" letter-spacing="1">
+<textPath href="#m18">TYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0STYP0S</textPath>
+</text>
+</svg>
